@@ -1,0 +1,123 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/mortise.html",
+ "product": "Mortise",
+ "proof_hash": "0xd02f579679ff2e96c1a05fc99259bfcbc55a75c8c0bb25dd1a3c2bc986b426b1",
+ "team_excluded_entities": [
+  {
+   "entity": "0x0db681df063cdb67da3dc0feecc37cc48de44d88",
+   "reason": "funded by the team",
+   "team_address": "0xf6c99129c1b2e2988cd4d15d67cb2dd26a8e9501"
+  },
+  {
+   "entity": "0x3479ad05ea7f405859f0835acba7016deeebbb64",
+   "reason": "team member",
+   "team_address": null
+  },
+  {
+   "entity": "0x8fa4827e8c6272a96641ffd6644382d7e691fc06",
+   "reason": "team member",
+   "team_address": null
+  },
+  {
+   "entity": "0x98bade46917c5e71d1ff01f7566c07af80d84b8c",
+   "reason": "team member",
+   "team_address": null
+  }
+ ],
+ "wallets": [
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x02ad752a589be2e97f3388c1470fed8b1c266036",
+   "funder": {
+    "address": "0xc8ae437c168d961f16192fabe24b5f5a3f214214",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x02ad752a589be2e97f3388c1470fed8b1c266036"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x2598e740a724f70ab28a366a72872ca790e9c372",
+   "funder": {
+    "address": "0xf977aa78422c51eb3d8c5f1052c48cb7783a6892",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x2598e740a724f70ab28a366a72872ca790e9c372"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x405e2b88c7cc65d010a35e7067b1cdc15868a9ad",
+   "funder": {
+    "address": "0xff528cc20f1792aeffbb6f98ddbe1a8041129e15",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x405e2b88c7cc65d010a35e7067b1cdc15868a9ad"
+  },
+  {
+   "bridge_origin": null,
+   "days": 8,
+   "entity_minimum": "0x7438bfcf362598bd233c9ed48e8f87039cc986ac",
+   "funder": {
+    "address": "0xf8c1db674c8e436ab9a496010e3b602f2eb5565b",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x7438bfcf362598bd233c9ed48e8f87039cc986ac"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 3,
+   "entity_minimum": "0x7441f34be1d3acd537c62f8f1a524ff258147e32",
+   "funder": {
+    "address": "0xd782268f600403843484b70710daee6846fc0db8",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x7441f34be1d3acd537c62f8f1a524ff258147e32"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0xf0adfd9b531762852d18c6488c7efd8260885be5",
+   "funder": {
+    "address": "0xc7df8aedacc05c5eae99c90989aeaf1af0c176e5",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xf0adfd9b531762852d18c6488c7efd8260885be5"
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/troya-agent.html",
+ "product": "Troya",
+ "proof_hash": "0xbf78c6b329bc2d6d68c78bbab68b12298a9c41a83aaa06e0ed25271e47432369",
+ "team_excluded_entities": [
+  {
+   "entity": "0x12a05719851c8375342de65c9105329c81f57054",
+   "reason": "team member",
+   "team_address": null
+  },
+  {
+   "entity": "0x57b09fe6dab0a7d3776e56e6388c773d6c4d09e4",
+   "reason": "team member",
+   "team_address": null
+  }
+ ],
+ "wallets": [
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 3,
+   "entity_minimum": "0x2844310391cd489c8e2dcd5ba7e34aa47a37c6ce",
+   "funder": {
+    "address": "0x9bc462bce2acd6fbe2ef5470d55b439453451083",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x2844310391cd489c8e2dcd5ba7e34aa47a37c6ce"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 12,
+   "entity_minimum": "0x41d7562773a0be302d623e34206e37ee9e0f8386",
+   "funder": {
+    "address": "0x394311a6aaa0d8e3411d8b62de4578d41322d1bd",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x41d7562773a0be302d623e34206e37ee9e0f8386"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 12,
+   "entity_minimum": "0x4a8bf81968beed20625b7ba7ad549d5b1efe9b30",
+   "funder": {
+    "address": "0xada5bb90d0de0bd1b6f3938708f49295a8d1f7cb",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x4a8bf81968beed20625b7ba7ad549d5b1efe9b30"
+  },
+  {
+   "bridge_origin": null,
+   "days": 4,
+   "entity_minimum": "0x6b4a12a337371b7ee453e2dba07f0aa7ba95eb39",
+   "funder": {
+    "address": "0x937533f8eb47a10b529a42a7154b73ceca33390b",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "same funder"
+   ],
+   "wallet": "0x6b4a12a337371b7ee453e2dba07f0aa7ba95eb39"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 11,
+   "entity_minimum": "0x71d77e13675d1f0935bae8c2c31a7b1a1d2ef2a7",
+   "funder": {
+    "address": "0x394311a6aaa0d8e3411d8b62de4578d41322d1bd",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x71d77e13675d1f0935bae8c2c31a7b1a1d2ef2a7"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 7,
+   "entity_minimum": "0x7b3e980c2bce24dcc9e2a2b36dd4a4e10c9416e8",
+   "funder": {
+    "address": "0x511808449be470efaf4131838b2d4998500a6f72",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x7b3e980c2bce24dcc9e2a2b36dd4a4e10c9416e8"
+  },
+  {
+   "bridge_origin": null,
+   "days": 5,
+   "entity_minimum": "0x6b4a12a337371b7ee453e2dba07f0aa7ba95eb39",
+   "funder": {
+    "address": "0x937533f8eb47a10b529a42a7154b73ceca33390b",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "same funder"
+   ],
+   "wallet": "0xa38e7bfcce27fc62c4f938521e7cb97c292206ad"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 3,
+   "entity_minimum": "0xb1d11f275618ed13c00e882131146393c1d7f21e",
+   "funder": {
+    "address": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xb1d11f275618ed13c00e882131146393c1d7f21e"
+  },
+  {
+   "bridge_origin": null,
+   "days": 3,
+   "entity_minimum": "0xd406369b049bf4f209451b6840c2209857e892e2",
+   "funder": {
+    "address": "0xe27d4cb1759bae0188126bd62d415a6fa528ffe5",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xd406369b049bf4f209451b6840c2209857e892e2"
+  }
+ ]
+}

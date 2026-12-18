@@ -1,0 +1,119 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/polydash.html",
+ "product": "Polydash",
+ "proof_hash": "0x42c539f58072cfa70e54cce864da85c8afe0d0408b2efa5e2e703c2a1218970e",
+ "team_excluded_entities": [
+  {
+   "entity": "0x3e298c64b4073ccffd9df671ebaedb886dcb9270",
+   "reason": "funded by the team",
+   "team_address": "0x89df38df79c0a7e96214c596cef5773d2ac353f1"
+  },
+  {
+   "entity": "0x9a21c75ac263cc43125e70200636f6397f8776d0",
+   "reason": "team member",
+   "team_address": null
+  }
+ ],
+ "wallets": [
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x260ef46e024471d8b3bfb3e137f81ca5030955a5",
+   "funder": {
+    "address": "0x825e0d093d584b3dc0e28afc1bebf39a95b693da",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x260ef46e024471d8b3bfb3e137f81ca5030955a5"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0x825e0d093d584b3dc0e28afc1bebf39a95b693da",
+   "funder": {
+    "address": "0xa5a5491bca93dd4c076e4906e79e7673f4a5a142",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x825e0d093d584b3dc0e28afc1bebf39a95b693da"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 5,
+   "entity_minimum": "0x93f2e35f92d7b5907a391dab92aa50c2ad1c873f",
+   "funder": {
+    "address": "0xd782268f600403843484b70710daee6846fc0db8",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x93f2e35f92d7b5907a391dab92aa50c2ad1c873f"
+  },
+  {
+   "bridge_origin": null,
+   "days": 7,
+   "entity_minimum": "0xa196f298f6a6b393a64ea899fd32095997c7e8c4",
+   "funder": {
+    "address": "0xc8947be19fc2eadca09141a8c6d3ea7cb0a5902c",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xa196f298f6a6b393a64ea899fd32095997c7e8c4"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 13,
+   "entity_minimum": "0xb4d1340303d89ccc48a19cdbdb5723aeceda933d",
+   "funder": {
+    "address": "0xada5bb90d0de0bd1b6f3938708f49295a8d1f7cb",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xb4d1340303d89ccc48a19cdbdb5723aeceda933d"
+  },
+  {
+   "bridge_origin": null,
+   "days": 6,
+   "entity_minimum": "0xee48e4bbc50c25f336ecb78f451373cbc351f221",
+   "funder": {
+    "address": "0x2cff890f0378a11913b6129b2e97417a2c302680",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xee48e4bbc50c25f336ecb78f451373cbc351f221"
+  }
+ ]
+}

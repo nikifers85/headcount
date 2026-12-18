@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Declare your contracts — Headcount</title>
+<meta name="description" content="Confirm your product&#x27;s entry on Headcount: declare its contracts with a signature or a file in your repository.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Headcount">
+<meta property="og:title" content="Declare your contracts — Headcount">
+<meta property="og:description" content="Confirm your product&#x27;s entry on Headcount: declare its contracts with a signature or a file in your repository.">
+<meta name="twitter:title" content="Declare your contracts — Headcount">
+<meta name="twitter:description" content="Confirm your product&#x27;s entry on Headcount: declare its contracts with a signature or a file in your repository.">
+<meta property="og:url" content="https://nikifers85.github.io/headcount/declare.html">
+<meta property="og:image" content="https://nikifers85.github.io/headcount/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nikifers85.github.io/headcount/assets/og.png">
+<link rel="canonical" href="https://nikifers85.github.io/headcount/declare.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%2210%22 fill=%22%232A39F0%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><span aria-hidden="true">Headc<i class="o"></i>unt</span><span class="sr">Headcount</span></a>
+<nav aria-label="Main"><a href="index.html#ranking">Ranking</a><a href="method.html">Method</a><a href="declare.html">Declare</a><a href="index.html#data">Data</a></nav>
+</div></header>
+<main id="main" class="wrap doc">
+
+<h1>Declare your contracts</h1>
+<p class="lede">Confirm your entry. Declared contracts replace our attribution, and only declared products will be able to receive milestone payments.</p>
+<section aria-labelledby="d1"><h2 id="d1">How it works</h2>
+<ol>
+<li>Fill in the form. The page builds the declaration as canonical JSON (keys sorted, no spaces, UTF-8), the same serialization as the proof files.</li>
+<li>Prove that you control the contracts, in one of two ways: sign the declaration with the address that deployed one of the contracts or with its current <code>owner()</code>; or publish the same JSON as <code>headcount.json</code> at the root of the public repository that the product page cites as its source.</li>
+<li>Send us the result (see <a href="about.html#a2">Corrections</a>). We check it and update the product page: the chip “attribution unconfirmed” becomes “declared by the team”, with the date and the route, and the page shows your name and links.</li>
+</ol>
+<p>Nothing on this page is sent to any server. The form runs in your browser.</p>
+</section>
+<noscript><p class="note">This form needs JavaScript. Without it, write the declaration by hand in the format below.</p></noscript>
+<div id="decl-js" hidden>
+<section aria-labelledby="d2"><h2 id="d2">Declaration</h2>
+<form id="decl-form" class="decl-form" data-repo-url="https://github.com/nikifers85/headcount">
+<label for="f-product">Product name</label><input id="f-product" required maxlength="80" autocomplete="off">
+<label for="f-contracts">Contracts on Robinhood Chain (one address per line)</label><textarea id="f-contracts" rows="4" required spellcheck="false"></textarea>
+<label for="f-payout">Payout address</label><input id="f-payout" required spellcheck="false" autocomplete="off">
+<label for="f-site">Website (https://…, optional)</label><input id="f-site" type="url">
+<label for="f-x">X profile (https://…, optional)</label><input id="f-x" type="url">
+<label for="f-repo">Repository (https://…, optional)</label><input id="f-repo" type="url">
+<label for="f-date">Date</label><input id="f-date" pattern="[0-9]{4}-[0-9]{2}-[0-9]{2}">
+<p id="decl-errors" class="errors" role="alert"></p>
+<p><button type="submit">Build declaration</button></p>
+</form>
+</section>
+<section aria-labelledby="d3" hidden><h2 id="d3">Text to sign or publish</h2>
+<pre><code id="decl-text"></code></pre>
+<p><button type="button" data-copy="decl-text">Copy</button></p>
+<h3>Sign with a wallet</h3>
+<p><button type="button" id="sign-btn">Sign with wallet</button> <span id="sign-status" role="status"></span></p>
+<h3>Without a wallet</h3>
+<p>Any tool that makes a <code>personal_sign</code> (EIP-191) signature works, as long as it signs this exact text, byte for byte, with no added spaces or line breaks. Paste the signing address and the signature here:</p>
+<div class="decl-form">
+<label for="m-signer">Signer address</label><input id="m-signer" spellcheck="false" autocomplete="off">
+<label for="m-signature">Signature</label><input id="m-signature" spellcheck="false" autocomplete="off">
+<p><button type="button" id="manual-btn">Make result</button></p>
+</div>
+</section>
+<section aria-labelledby="d4" hidden><h2 id="d4">Result</h2>
+<p>Declaration, signer and signature. Copy it and send it to us.</p>
+<pre><code id="result-text"></code></pre>
+<p><button type="button" data-copy="result-text">Copy</button></p>
+<p><a id="issue-link" href="#" hidden>Open an issue with this result</a></p>
+</section>
+</div>
+<section aria-labelledby="d5"><h2 id="d5">Repository route</h2>
+<ol>
+<li>Build the declaration above, or write it by hand.</li>
+<li>Save the text to sign, exactly as shown, as <code>headcount.json</code> at the root of the public repository that your product page cites as its source.</li>
+<li>Tell us (see <a href="about.html#a2">Corrections</a>). We compare the file with the declaration and update the page.</li>
+</ol>
+<p>Products whose source is the Uniswap hook list cite no repository: use a signature.</p>
+</section>
+<section aria-labelledby="d6"><h2 id="d6">Format</h2>
+<pre><code>{&quot;chain_id&quot;:4663,&quot;contracts&quot;:[&quot;0x1111111111111111111111111111111111111111&quot;,&quot;0x2222222222222222222222222222222222222222&quot;],&quot;date&quot;:&quot;2026-12-18&quot;,&quot;headcount_declaration&quot;:1,&quot;links&quot;:{&quot;repo&quot;:&quot;&quot;,&quot;site&quot;:&quot;https://example.org&quot;,&quot;x&quot;:&quot;&quot;},&quot;payout&quot;:&quot;0x3333333333333333333333333333333333333333&quot;,&quot;product&quot;:&quot;Example&quot;}</code></pre>
+<p>Contracts and the payout address in lowercase; contracts sorted and without repeats; links empty or starting with <code>https://</code>. Every declared contract must already be on a product page: a contract that is not there has to be measured first.</p>
+</section>
+
+</main>
+<footer class="foot"><div class="wrap"><dl class="build"><div><dt>Method</dt><dd><a href="method.html">0.3</a></dd></div><div><dt>Period</dt><dd>16 Nov 2026 23:14 – 16 Dec 2026 23:14 UTC</dd></div><div><dt>Blocks</dt><dd>116,132,717 – 139,870,150</dd></div><div><dt>Built from</dt><dd>the census data of 2026-12-18, engine commit <code>aaf0029</code></dd></div></dl><p class="foot-nav"><a href="index.html#data">Data</a> <a href="about.html">About</a> <a href="https://github.com/nikifers85/headcount">Source</a></p></div></footer>
+<script src="assets/declare.js" defer></script>
+</body>
+</html>

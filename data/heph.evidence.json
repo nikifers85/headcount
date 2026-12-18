@@ -1,0 +1,54 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/heph.html",
+ "product": "Heph",
+ "proof_hash": "0x6a22b6b8ee8acea006cae7ef9c202cf2801f1936f268df53c0d244c5ddc3d022",
+ "team_excluded_entities": [
+  {
+   "entity": "0x02045c0c0743e893ed6d9e731311b948dd1ef27b",
+   "reason": "funded by the team",
+   "team_address": "0x911bf0fd05a53ec2d06952ee2fca8b17cbea3bad"
+  },
+  {
+   "entity": "0x911bf0fd05a53ec2d06952ee2fca8b17cbea3bad",
+   "reason": "team member",
+   "team_address": null
+  }
+ ],
+ "wallets": [
+  {
+   "bridge_origin": null,
+   "days": 6,
+   "entity_minimum": "0x21269fcba3209119049f57e226cf265baa054133",
+   "funder": {
+    "address": null,
+    "class": "no visible ETH inflow",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x21269fcba3209119049f57e226cf265baa054133"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x76658763b5b8b5f7ac251604835d1f3ed851a356",
+   "funder": {
+    "address": null,
+    "class": "no visible ETH inflow",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x76658763b5b8b5f7ac251604835d1f3ed851a356"
+  }
+ ]
+}

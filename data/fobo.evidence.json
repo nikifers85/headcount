@@ -1,0 +1,164 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/fobo.html",
+ "product": "fobo",
+ "proof_hash": "0x61118e98bc492495373a6070595d7494948a61cf0a933212dd25b2b6bce75633",
+ "team_excluded_entities": [],
+ "wallets": [
+  {
+   "bridge_origin": null,
+   "days": 3,
+   "entity_minimum": "0x1c786e531d1534380eceb8b70cb97b27ac5afc51",
+   "funder": {
+    "address": "0x86c94bb72879422103c1b4f85fef07a98c123692",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x1c786e531d1534380eceb8b70cb97b27ac5afc51"
+  },
+  {
+   "bridge_origin": null,
+   "days": 7,
+   "entity_minimum": "0x25c7aa4ffebb3f34f220250538745fbf1978f367",
+   "funder": {
+    "address": "0xa22e20f112dba48afb1552bdce5bfa78661ea9a2",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x25c7aa4ffebb3f34f220250538745fbf1978f367"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0x310e989c73b58591bb61596972b5019354f8b668",
+   "funder": {
+    "address": "0xada5bb90d0de0bd1b6f3938708f49295a8d1f7cb",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x310e989c73b58591bb61596972b5019354f8b668"
+  },
+  {
+   "bridge_origin": null,
+   "days": 4,
+   "entity_minimum": "0x62b0b4f6682bfedff292f5b21c875e0f50cf0384",
+   "funder": {
+    "address": "0xdbacbf5a51235eb4f6ebc1cf051a957d5576bf4d",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x62b0b4f6682bfedff292f5b21c875e0f50cf0384"
+  },
+  {
+   "bridge_origin": null,
+   "days": 6,
+   "entity_minimum": "0x66528e66c1c14c0d7ff4daf2d080f8e1dc24326b",
+   "funder": {
+    "address": "0x32a83fecc8359d4389961a571371cea7535e195d",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x66528e66c1c14c0d7ff4daf2d080f8e1dc24326b"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 8,
+   "entity_minimum": "0x76d31fceea8daf40b70f4d00d7241167665d3b90",
+   "funder": {
+    "address": "0x2bb27b73c602643f42471d4751fe4fc4eebefbd1",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x76d31fceea8daf40b70f4d00d7241167665d3b90"
+  },
+  {
+   "bridge_origin": null,
+   "days": 18,
+   "entity_minimum": "0x98ef7686bb53fbdfb54863fe9bd75c0f3ea247d2",
+   "funder": {
+    "address": "0x46410d9fdb5114d8f5e7ef097601389720456483",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x98ef7686bb53fbdfb54863fe9bd75c0f3ea247d2"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 2,
+   "entity_minimum": "0xa22e20f112dba48afb1552bdce5bfa78661ea9a2",
+   "funder": {
+    "address": "0x52286e3017a4f6ebc152b3e669d9efbc8cff55a5",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xa22e20f112dba48afb1552bdce5bfa78661ea9a2"
+  },
+  {
+   "bridge_origin": null,
+   "days": 3,
+   "entity_minimum": "0xe56285a34f352ec6560479c53dae6b11c4980465",
+   "funder": {
+    "address": "0x74200a1b7654a79e4106e8b41385804ef3ef42e6",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xe56285a34f352ec6560479c53dae6b11c4980465"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0xee05dd8feecfaad053325719413e4b60720ba594",
+   "funder": {
+    "address": "0x3438fb83464c1c10c4524cd9284c29457be5ff50",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xee05dd8feecfaad053325719413e4b60720ba594"
+  }
+ ]
+}

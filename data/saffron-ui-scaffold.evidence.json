@@ -1,0 +1,14 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/saffron-ui-scaffold.html",
+ "product": "saffron-ui-scaffold vaults",
+ "proof_hash": "0x3e88eb7f32a42d5a4c0196748cdf9ff8be00be5df5cd162892764d0c6ca6be0e",
+ "team_excluded_entities": [],
+ "wallets": []
+}

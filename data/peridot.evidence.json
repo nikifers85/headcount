@@ -1,0 +1,14 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/peridot.html",
+ "product": "Peridot",
+ "proof_hash": "0x8c1ddd87b20120a73bb56a68e35441905458a6e1ec705b6f5d51cf820f9cbaab",
+ "team_excluded_entities": [],
+ "wallets": []
+}

@@ -1,0 +1,108 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/nftxv4hook-aa49ad.html",
+ "product": "NFTXV4Hook",
+ "proof_hash": "0x4a855adde6c5d86fc659f18d8b7a3a865a9ea01d037a543b5dce77ff3013d859",
+ "team_excluded_entities": [],
+ "wallets": [
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 12,
+   "entity_minimum": "0x2d4dbb65bfeb78bf33db8381b381f7e909a395be",
+   "funder": {
+    "address": "0x394311a6aaa0d8e3411d8b62de4578d41322d1bd",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x2d4dbb65bfeb78bf33db8381b381f7e909a395be"
+  },
+  {
+   "bridge_origin": null,
+   "days": 9,
+   "entity_minimum": "0x3a65f764623cbbcc6bb22141c9b44a3d2082d53f",
+   "funder": {
+    "address": "0xf9dff5d16439b7a24419be1484abd50e2c60e620",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x3a65f764623cbbcc6bb22141c9b44a3d2082d53f"
+  },
+  {
+   "bridge_origin": null,
+   "days": 3,
+   "entity_minimum": "0x5444d7b164d037cd296a17039bcc840ac5a9a811",
+   "funder": {
+    "address": "0x327b9dee1830f8201efa751fd96f7b1ad0b300a1",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x5444d7b164d037cd296a17039bcc840ac5a9a811"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 5,
+   "entity_minimum": "0x7d7ff0c00ca185eb725a3f0c5a86c4968cf7eec8",
+   "funder": {
+    "address": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x7d7ff0c00ca185eb725a3f0c5a86c4968cf7eec8"
+  },
+  {
+   "bridge_origin": null,
+   "days": 3,
+   "entity_minimum": "0xa4adb185391fa5894b0fc881c6523cce5c5b133f",
+   "funder": {
+    "address": "0x5099249b903299d831ede682b2431334cfef7c5e",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xa4adb185391fa5894b0fc881c6523cce5c5b133f"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 4,
+   "entity_minimum": "0xb2d0b117d36cd9a74bafdb3d01ff754b30a66e23",
+   "funder": {
+    "address": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xb2d0b117d36cd9a74bafdb3d01ff754b30a66e23"
+  }
+ ]
+}

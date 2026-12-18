@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nikifers85.github.io/headcount/sitemap.xml

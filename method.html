@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Method — Headcount</title>
+<meta name="description" content="How Headcount counts real users: real senders, repeat use, grouped wallets and the team left out.">
+<meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Headcount">
+<meta property="og:title" content="Method — Headcount">
+<meta property="og:description" content="How Headcount counts real users: real senders, repeat use, grouped wallets and the team left out.">
+<meta name="twitter:title" content="Method — Headcount">
+<meta name="twitter:description" content="How Headcount counts real users: real senders, repeat use, grouped wallets and the team left out.">
+<meta property="og:url" content="https://nikifers85.github.io/headcount/method.html">
+<meta property="og:image" content="https://nikifers85.github.io/headcount/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nikifers85.github.io/headcount/assets/og.png">
+<link rel="canonical" href="https://nikifers85.github.io/headcount/method.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22%3E%3Ccircle cx=%2212%22 cy=%2212%22 r=%2210%22 fill=%22%232A39F0%22/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><span aria-hidden="true">Headc<i class="o"></i>unt</span><span class="sr">Headcount</span></a>
+<nav aria-label="Main"><a href="index.html#ranking">Ranking</a><a href="method.html">Method</a><a href="declare.html">Declare</a><a href="index.html#data">Data</a></nav>
+</div></header>
+<main id="main" class="wrap doc">
+<h1>Method</h1><section aria-labelledby="m0"><h2 id="m0">Definition</h2><p>A real user is a group of wallets that the method cannot tell apart from one person or one organization, among the wallets that used a product’s contracts on two or more days in the period. The published figure, “Real users”, is the conservative minimum described below.</p>
+<p>Example: across the 38 products, 15,021 wallets used the contracts, 4,587 of them on two or more days, and they make 2,783 real users.</p></section><section aria-labelledby="m1"><h2 id="m1">What is measured</h2><ul><li>All logs of the product’s contracts in the period (blocks 116,132,717 – 139,870,150), and the receipt of every transaction that emitted them.</li>
+<li>The real sender of each transaction: <code>tx.from</code>, the sender of an ERC-4337 <code>UserOperationEvent</code>, or the end user behind a relayer. In this census: 326,211 transactions by <code>tx.from</code>, 4,124 by ERC-4337 sender and 4,955 by relayer end user.</li>
+<li>Only wallets with activity on two or more UTC days count. Example: UniswapV4KEMHook has 3,516 wallets; 739 of them were active on two or more days.</li>
+<li>Products with more than 60,000 transactions in the period are measured on a sample: a transaction is kept when <code>int(hash) % m == 0</code>, with <code>m = ceil(total / 20,000)</code>. The page is marked “sample” and its figures are minimums. Example: VolatilePairHook, 1,973,227 transactions, sample 1 in 99 (20,118 measured). Fables (154,768 transactions) was measured in full.</li></ul></section><section aria-labelledby="m2"><h2 id="m2">Funder classes</h2><p>The funder of a wallet is the address that sent it its first ETH on Robinhood Chain (from Blockscout). Each funder gets a class from a versioned list of addresses kept with the method:</p>
+<ul><li><strong>bridge</strong>: a bridge contract or its solver/relayer (Relay, Across, Layerswap, the native bridge and others). 1,643 counted wallets.</li>
+<li><strong>exchange</strong>: an exchange wallet. 61 counted wallets.</li>
+<li><strong>operator</strong>: a wallet or service operator. 81 counted wallets.</li>
+<li><strong>known contract</strong>: a pass-through contract such as Multicall3 or a router; the transaction sender counts instead.</li>
+<li><strong>unidentified</strong>: anything else, including high-volume addresses without a public label. 2,338 counted wallets.</li></ul>
+<p>An address outside the list takes its class from its public Blockscout label when it has one. 120 counted wallets show no ETH inflow.</p>
+<p><strong>Effective funder.</strong> Bridge: the origin address, when it can be resolved, differs from the wallet and is not infrastructure; none when the origin is the wallet itself (“self-bridged”) or cannot be resolved. Exchange, operator or known contract: none. Any other funder, including unidentified: the funder itself.</p></section><section aria-labelledby="m3"><h2 id="m3">Grouping rules</h2><ul>
+<li><strong>Same funder or same bridge origin.</strong> Wallets with the same effective funder are one group. Example: <a class="addr" href="https://robinhoodchain.blockscout.com/address/0xb240fbfadedd77ab8300bee42e4942cd18efb6ca"><code>0xb240…b6ca</code></a> funded 115 wallets of Priors, which count as one. Across: 472 of 534 counted wallets bridged from their own address on another chain, so the bridge does not group them.</li>
+<li><strong>Joint arrival.</strong> 3 or more counted wallets whose funds arrive through the same bridge or the same exchange (by name, not by address) within 60 minutes; overlapping windows are chained. Example: Priors, 128 wallets through Relay between 28 Oct 2026 00:07 and 00:19 UTC, one every 6 seconds (median).</li>
+<li><strong>Same delivery (batch).</strong> Inside a joint arrival, 3 or more wallets that received the same delivery are one group: the same ETH (±1%) and the same tokens in the funding transaction, either none or the same token with the same amount (±1%). Tokens are read from the ERC-20 Transfer events to the wallet in that transaction’s receipt. Example: Priors, 195 wallets in 21 batches.</li>
+<li><strong>Fixed order.</strong> Inside a joint arrival, wallets are ordered by funding time. Two consecutive wallets are in order on a day when the second one’s first product transaction comes after the first one’s and less than 25,000 blocks later (about 45 minutes). Pairs in order on 2 or more days are joined; each joined group of 3 or more is one group. Example: Umia, 10 wallets in 2 groups.</li></ul></section><section aria-labelledby="m4"><h2 id="m4">Team</h2><p>The team is the deployers of the measured contracts and their current <code>owner()</code>. A group is left out when any of its wallets belongs to the team or was funded by it, directly, through a bridge origin or through its effective funder. Each page shows how many wallets were left out. Example: TokyoFuturo, 282 wallets left out.</p></section><section aria-labelledby="m5"><h2 id="m5">Conservative minimum</h2><p>Two figures come out of the groups above, without the team:</p>
+<ul><li><strong>Upper figure</strong>: groups by effective funder, fixed order and batch.</li>
+<li><strong>Real users</strong> (the conservative minimum, the public figure): the same, and also each joint arrival of wallets whose origin is unresolved counts as one. Wallets that arrive through an exchange count as unresolved.</li></ul>
+<p>Example: Priors has an upper figure of 81 and 30 real users, because 227 wallets arrived through Relay with an unresolved origin.</p></section><section aria-labelledby="m6"><h2 id="m6">Proof hash</h2><p>Each product page publishes keccak256 of the canonical JSON (keys sorted, no spaces, UTF-8) of <code>{metodo, chain_id, contratos, bloque_inicio, bloque_fin, entidades_usuarios, entidades_minimo}</code> (method version, chain id, product contracts, first block, last block, groups behind the upper figure, groups behind the real users), each group as <code>{id, financiadores_efectivos, actores}</code> (group id, effective funders, wallets). The proof file holds exactly those bytes, so keccak256 of the file is the hash. Example: Priors, <code class="hash">0x4d74b4934555a605bde7556ec97654badf6efc76c1d6cdd3ec53354bd37febed</code>.</p>
+<p>To check a proof file in Python:</p>
+<pre><code>from eth_hash.auto import keccak  # pip install &quot;eth-hash[pycryptodome]&quot;
+
+data = open(&quot;priors.proof.json&quot;, &quot;rb&quot;).read()
+print(&quot;0x&quot; + keccak(data).hex())</code></pre></section><section aria-labelledby="m7"><h2 id="m7">Known limits</h2><ul>
+<li>Relay does not show where the funds came from: its API only shows requests created with one’s own key. Wallets funded through Relay have no resolved origin (1,021 counted wallets in this census, summed per product).</li>
+<li>Someone who funds each wallet separately, from different sources and at different times, is not detected.</li>
+<li>A product measured on a sample gives a minimum.</li>
+<li>Attributions are unconfirmed: they come from public repositories and the Uniswap hook list.</li>
+<li>The funder is whoever sends the first ETH on Robinhood Chain; funding on other chains is not followed, except the origin of Across and native-bridge transfers.</li>
+<li>Fixed order uses 25,000 blocks as about 45 minutes, the average pace of the period.</li></ul></section><section aria-labelledby="m8"><h2 id="m8">Version</h2><p>Method 0.3, December 2026.</p><p>Period: 16 Nov 2026 23:14 – 16 Dec 2026 23:14 UTC (blocks 116,132,717 – 139,870,150).</p><p>Engine commit: <code>aaf0029</code>.</p></section>
+</main>
+<footer class="foot"><div class="wrap"><dl class="build"><div><dt>Method</dt><dd><a href="method.html">0.3</a></dd></div><div><dt>Period</dt><dd>16 Nov 2026 23:14 – 16 Dec 2026 23:14 UTC</dd></div><div><dt>Blocks</dt><dd>116,132,717 – 139,870,150</dd></div><div><dt>Built from</dt><dd>the census data of 2026-12-18, engine commit <code>aaf0029</code></dd></div></dl><p class="foot-nav"><a href="index.html#data">Data</a> <a href="about.html">About</a> <a href="https://github.com/nikifers85/headcount">Source</a></p></div></footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

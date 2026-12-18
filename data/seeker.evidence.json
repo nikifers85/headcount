@@ -1,0 +1,469 @@
+{
+ "blocks": [
+  116132717,
+  139870150
+ ],
+ "chain_id": 4663,
+ "method": "0.3",
+ "note": "Wallets active on 2 or more UTC days in the period that count towards the figures. Wallets excluded as team appear only as excluded entities, without their members.",
+ "page": "p/seeker.html",
+ "product": "Seeker",
+ "proof_hash": "0xc4f29b916540cd3ed6b5333463dd38e6cbf449910557f6c574f963e29fdef98a",
+ "team_excluded_entities": [],
+ "wallets": [
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x059a373bb794720631113b191980552a04f1b8eb",
+   "funder": {
+    "address": "0x211d98242e4c58e9eb17e3cc135a165bd59dd172",
+    "class": "operator",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x059a373bb794720631113b191980552a04f1b8eb"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x153caf54186ee743aab5c3006c047d14f2edb1fa",
+   "funder": {
+    "address": "0x5af772e038a0e88e9b489c6bcb42992b4eb09a25",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x153caf54186ee743aab5c3006c047d14f2edb1fa"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 9,
+   "entity_minimum": "0x1f12d4ff4ae516b997472c1dba89f2e3a35d4de2",
+   "funder": {
+    "address": "0x56c262027e0de4aea31d2489529cb25d23e58a8b",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x1f12d4ff4ae516b997472c1dba89f2e3a35d4de2"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 4,
+   "entity_minimum": "0x1f1fd066530f3e7c834acf533a568e0af849bd89",
+   "funder": {
+    "address": "0x514aa066504a926f754e5a2f2c012e8efc5234fa",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x1f1fd066530f3e7c834acf533a568e0af849bd89"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x2e40fcaaccfacf8614acd4411d52a23d8f1b7782",
+   "funder": {
+    "address": "0xfbaf43501b66b55a20b12b9b83d0bf1d3cecae7f",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x2e40fcaaccfacf8614acd4411d52a23d8f1b7782"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0x45d2bafe56c85433e0b9f9b50dd124ea3041f223",
+   "funder": {
+    "address": "0xada5bb90d0de0bd1b6f3938708f49295a8d1f7cb",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x45d2bafe56c85433e0b9f9b50dd124ea3041f223"
+  },
+  {
+   "bridge_origin": null,
+   "days": 3,
+   "entity_minimum": "0x4d5facf7f06086c76ee220311e8919ca83012f9b",
+   "funder": {
+    "address": "0x52f55eb45ed191b29979e662ef83b975b57ceaf5",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x4d5facf7f06086c76ee220311e8919ca83012f9b"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0x4eb859fc83977267fbb6ae1066a51fb4c9086c28",
+   "funder": {
+    "address": "0x07ae8551be970cb1cca11dd7a11f47ae82e70e67",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x4eb859fc83977267fbb6ae1066a51fb4c9086c28"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0x4ee5dcaef82cf491ebaf810318191e0af961dd0d",
+   "funder": {
+    "address": "0x56c262027e0de4aea31d2489529cb25d23e58a8b",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x4ee5dcaef82cf491ebaf810318191e0af961dd0d"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0x5b7ea1c85a57282f431f16519c6c883b9ce3a356",
+   "funder": {
+    "address": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x5b7ea1c85a57282f431f16519c6c883b9ce3a356"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0x734ebece6d698a50cf90ac9bf15e3f16dc34a204",
+   "funder": {
+    "address": "0xf70da97812cb96acdf810712aa562db8dfa3dbef",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x734ebece6d698a50cf90ac9bf15e3f16dc34a204"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x79c3b59f942b6682b68c55b9fdd2c264504b27a3",
+   "funder": {
+    "address": "0x63f380d20aeea741ea8c9abfe2eeecaef70966f3",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x79c3b59f942b6682b68c55b9fdd2c264504b27a3"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 2,
+   "entity_minimum": "0x7ae2aad8579b4955245f8d87309b4bbb66a6590d",
+   "funder": {
+    "address": "0x394311a6aaa0d8e3411d8b62de4578d41322d1bd",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x7ae2aad8579b4955245f8d87309b4bbb66a6590d"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 2,
+   "entity_minimum": "0x88847d2bd246f182ff2d68692162398be4daaf92",
+   "funder": {
+    "address": "0x07ae8551be970cb1cca11dd7a11f47ae82e70e67",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x88847d2bd246f182ff2d68692162398be4daaf92"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0x88ba17335988823e2798160b4d14576c2754ce75",
+   "funder": {
+    "address": "0xf114fe08ac4aa24084f399f5a7c4c233be8c2766",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x88ba17335988823e2798160b4d14576c2754ce75"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0x915da37f772f9d87f84a9e521f2354124b17e621",
+   "funder": {
+    "address": "0x07ae8551be970cb1cca11dd7a11f47ae82e70e67",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0x915da37f772f9d87f84a9e521f2354124b17e621"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 2,
+   "entity_minimum": "0xa621164c4fcfe74e86093cbfa5fc84ae4991fd13",
+   "funder": {
+    "address": "0xcad97616f91872c02ba3553db315db4015cbe850",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xa621164c4fcfe74e86093cbfa5fc84ae4991fd13"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0xa9e9cbba6b8ac8dc2f5a3f4dc7826269faa9efdf",
+   "funder": {
+    "address": "0x28b1799739c44c82cd58967ab6b801c8b0d72fe6",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xa9e9cbba6b8ac8dc2f5a3f4dc7826269faa9efdf"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0xb1fd946884a1d97d07c4a79982354b88f188e163",
+   "funder": {
+    "address": "0xea60250e3d4aba43c257cc6a3c32ace887ff6a27",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xb1fd946884a1d97d07c4a79982354b88f188e163"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0xc27413d37376926a6b41b60cedb1093d13341aa9",
+   "funder": {
+    "address": "0xd3cdade63db0f499f23cd789fadd1448b13b64b4",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xc27413d37376926a6b41b60cedb1093d13341aa9"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0xc29324365009e083db31627d4787303c1253c8a0",
+   "funder": {
+    "address": "0xada5bb90d0de0bd1b6f3938708f49295a8d1f7cb",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xc29324365009e083db31627d4787303c1253c8a0"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Across",
+    "status": "self-bridged (resolved to the same address)"
+   },
+   "days": 2,
+   "entity_minimum": "0xc53bae370d80f503f9f98620baed997cc8760816",
+   "funder": {
+    "address": "0x07ae8551be970cb1cca11dd7a11f47ae82e70e67",
+    "class": "bridge",
+    "name": "Across"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xc53bae370d80f503f9f98620baed997cc8760816"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0xcd7b72d3dcb946de0aa997e30df99bfad14966dc",
+   "funder": {
+    "address": "0x1cd9d560440aab96f7b0a007ced7c2191cac5baf",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xcd7b72d3dcb946de0aa997e30df99bfad14966dc"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0xdedaf144f4a81a2d928c936393efa642f5ee246e",
+   "funder": {
+    "address": "0x18dd3c14e34c1bc379f7538068c59160d9f68e25",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xdedaf144f4a81a2d928c936393efa642f5ee246e"
+  },
+  {
+   "bridge_origin": {
+    "bridge": "Relay",
+    "status": "unresolved"
+   },
+   "days": 2,
+   "entity_minimum": "0xe490144dd593ed25ac489b863e93fbe34d8026a0",
+   "funder": {
+    "address": "0x0ec4e45f9ce3020024c0418a74cd31fbc487038f",
+    "class": "bridge",
+    "name": "Relay"
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xe490144dd593ed25ac489b863e93fbe34d8026a0"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0xeb94feff81bd0e6d1c44c80a732cb9f55f930e66",
+   "funder": {
+    "address": "0xcd7a8c3c38a0db2113b2d6e1e7949b0b789cdf1e",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xeb94feff81bd0e6d1c44c80a732cb9f55f930e66"
+  },
+  {
+   "bridge_origin": null,
+   "days": 2,
+   "entity_minimum": "0xf06d037aaf5fd9a8154efd540563aad24a5eaacd",
+   "funder": {
+    "address": "0xc29324365009e083db31627d4787303c1253c8a0",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xf06d037aaf5fd9a8154efd540563aad24a5eaacd"
+  },
+  {
+   "bridge_origin": null,
+   "days": 3,
+   "entity_minimum": "0xfac1b96d3eb2cc569d84826e000db713e41afcd0",
+   "funder": {
+    "address": "0xb28a64b5a37fe25ee2d864a33192dac41b04fb93",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xfac1b96d3eb2cc569d84826e000db713e41afcd0"
+  },
+  {
+   "bridge_origin": null,
+   "days": 3,
+   "entity_minimum": "0xfe6fac6620c89f7dda96d1b3c34300c75abbe6b8",
+   "funder": {
+    "address": "0xb2b0a18e389f5d1eee899e79ba41b17d4c7f6496",
+    "class": "unidentified",
+    "name": null
+   },
+   "grouped_by": [
+    "not grouped"
+   ],
+   "wallet": "0xfe6fac6620c89f7dda96d1b3c34300c75abbe6b8"
+  }
+ ]
+}

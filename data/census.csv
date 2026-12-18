@@ -1,0 +1,39 @@
+slug,product,category,source,attribution,sample_1_in,transactions,transactions_measured,wallets,active_2plus_days,not_team_funded,team_excluded,real_users,upper_figure,method,proof_hash,page
+uniswapv4kemhook-444552,UniswapV4KEMHook,Hooks and AMMs,Uniswap hook list,unconfirmed,1,12841,12841,3516,739,738,1,516,518,0.3,0x2801a7dc49d00f0e264b55d082a5ca3b6d8369cf9b9e6055f92dff9d3c30cae3,p/uniswapv4kemhook-444552.html
+fables,Fables,Hooks and AMMs,Uniswap hook list,unconfirmed,1,154768,154768,825,454,451,3,377,377,0.3,0x40cf3870915438badfd2fd027dce06cb60b699db906bf66354b68594b95ac98b,p/fables.html
+textile-contracts-v3,Textile,Hooks and AMMs,GitHub textile-protocol/textile-contracts-v3,unconfirmed,1,14941,14941,1632,383,383,0,359,359,0.3,0x65e4cfdf46712ebe5eaf8c4be90dc6fa1adbd769301069a6553a4a6437e04450,p/textile-contracts-v3.html
+slipstreamaggregator,SlipstreamAggregator,Hooks and AMMs,Uniswap hook list,unconfirmed,1,3292,3292,1252,315,314,1,305,305,0.3,0x2e49b10fce320106f7ba655cdd7ea9b47392d68bb9ea78bb1d46267c968e7356,p/slipstreamaggregator.html
+what-the-hook-official,What the Hook,Hooks and AMMs,GitHub DEVisOutOfRange/what-the-hook-official,unconfirmed,1,12285,12285,2065,498,497,1,288,288,0.3,0x8bcb480bb7ce26b26a7dedf6b0715b7ce0b143b7349120a9cd893a031f0f938d,p/what-the-hook-official.html
+stonkbroker-revenue,Stonkbroker,,GitHub ericmatamoros/stonkbroker_revenue,unconfirmed,1,3652,3652,366,182,181,1,161,176,0.3,0xb137b1cf6e10c852ffaf2a9d2a0e5d54c3ddc5b59e8d6e03ce11a81a94538622,p/stonkbroker-revenue.html
+volatilepairhook-987e33,VolatilePairHook,Hooks and AMMs,Uniswap hook list,unconfirmed,99,1973227,20118,1492,351,351,0,111,111,0.3,0x678c241a87ee19ae298cd9a87a0a0924896ef752df4439b197c53d564ee1e7a2,p/volatilepairhook-987e33.html
+binhook-v2-974215,BinHook V2,Hooks and AMMs,Uniswap hook list,unconfirmed,1,4828,4828,607,154,153,1,94,94,0.3,0x6fd6cea47b7e4a59ed01c10fa4103fe9ae68e09a8d52745d9a9f700fb753b045,p/binhook-v2-974215.html
+erc1967proxy-f667c5,CoinbarrelAdvancedHookV5Terminal,Hooks and AMMs,Uniswap hook list,unconfirmed,1,2197,2197,203,60,57,3,55,55,0.3,0xe1b35a6e51e99a68ad137babfab8c835a614bcbea842da780e70b01953196cba,p/erc1967proxy-f667c5.html
+stockriptokenhook-f29512,StockRip,Hooks and AMMs,Uniswap hook list,unconfirmed,1,549,549,259,56,56,0,51,51,0.3,0x109b877ee0dfa55ee200fbd28d8747c6c25ec4dfd591ae565d150997988d357e,p/stockriptokenhook-f29512.html
+contract-0x9982,RehypeDopplerHookInitializer,,verified contract name; project not identified,project unknown,1,1123,1123,411,198,198,0,46,46,0.3,0x9da837877196360c040be6bc0236704a3f7c6c3c207b99062ec14f2754308ba6,p/contract-0x9982.html
+hood-junkies-contracts,Hood Junkies,Vaults,GitHub devopsbe/hood-junkies-contracts,unconfirmed,1,1950,1950,86,44,43,1,42,42,0.3,0x58c7f1c34a0c56504d346bef0c851ec820fdd5a8dcad7f0e8846235ba9081eb4,p/hood-junkies-contracts.html
+tokyofuturo,TokyoFuturo,Agents,GitHub TokyoFuturo/TokyoFuturo,unconfirmed,1,38900,38900,406,357,75,282,37,37,0.3,0x22be3677e1ac6442dc4eeb61f92f28fba962d28e573da819ccc956acd192d73b,p/tokyofuturo.html
+gazzfun-open,GAZZFUN,Launches and memecoins,GitHub GAZZFUN/GAZZFUN_OPEN,unconfirmed,1,493,493,110,42,42,0,37,37,0.3,0x25d55b887d6429f566d22382efe941f4f7adbba0d7e490e064f98eb658417e67,p/gazzfun-open.html
+flock-v4-hook,FLock v4 hook,Hooks and AMMs,GitHub FLock-io/flock-v4-hook,unconfirmed,1,2369,2369,408,73,73,0,32,32,0.3,0x1046b1715999a75191ce6aa62cf9b08c6d159ee6b91202a5a25cace974715d94,p/flock-v4-hook.html
+priors,Priors,Agents,GitHub priors-agents/priors,unconfirmed,1,16737,16737,406,371,369,2,30,81,0.3,0x4d74b4934555a605bde7556ec97654badf6efc76c1d6cdd3ec53354bd37febed,p/priors.html
+fullrange-07b807,FullRange,Hooks and AMMs,Uniswap hook list,unconfirmed,1,2167,2167,59,33,33,0,30,30,0.3,0xafe142376003afdeb30a466373e3d3e76588754cbb104902f72bb893af8ebb51,p/fullrange-07b807.html
+nlyra-platform,Nlyra,Security and risk,GitHub NlyraProject/nlyra-platform,unconfirmed,1,474,474,43,34,31,3,29,29,0.3,0x6743526b8ce626f37fddde9f17c835bfc9c1b6f24bba95597a635061ed7e817e,p/nlyra-platform.html
+seeker,Seeker,,GitHub TheSeekerGame/seeker-net-staking,unconfirmed,1,290,290,195,29,29,0,29,29,0.3,0xc4f29b916540cd3ed6b5333463dd38e6cbf449910557f6c574f963e29fdef98a,p/seeker.html
+glowing-futures-inc,Glowing Futures,Options and perps,GitHub MrNjordy/glowing-futures-inc,unconfirmed,1,5206,5206,39,25,22,3,20,20,0.3,0xb715160e00f322da48c017d835f7b68f4371da2f0f724d54d2724b12e7290e30,p/glowing-futures-inc.html
+hookr-contracts,Hookr,Hooks and AMMs,GitHub Hookr-fun/hookr-contracts,unconfirmed,1,408,408,158,18,17,1,16,16,0.3,0xca7d66008f7006239230203da65235dc97c335dd8102bb55d07c1f2dabe87596,p/hookr-contracts.html
+drand-registry,Statics Genesis (EqualFi Labs),Security and risk,GitHub EqualFiLabs/drand-registry (contracts from EqualFiLabs/statics),unconfirmed,1,450,450,75,16,12,4,12,12,0.3,0x0310a385acfeae6b8e57e5b7aa588405113b6b4de43e5b5ba501def112a59205,p/drand-registry.html
+callput-robinhoodchain-contracts,CallPut,Options and perps,GitHub alanxxzero/callput-robinhoodchain-contracts,unconfirmed,1,39174,39174,31,19,11,8,11,11,0.3,0x760b707382c4f27fea36e726145d9619785df5f8978579146583aefc24cfa157,p/callput-robinhoodchain-contracts.html
+quopull-contracts,QuoPull,Hooks and AMMs,GitHub QuoPull/quopull-contracts,unconfirmed,1,92,92,53,11,11,0,11,11,0.3,0x124541fec1deda2332addf71ce3ef684c835cf921ef89f70752877d2946e14d7,p/quopull-contracts.html
+fobo,fobo,,GitHub fobodotfun/contracts,unconfirmed,1,83,83,18,10,10,0,10,10,0.3,0x61118e98bc492495373a6070595d7494948a61cf0a933212dd25b2b6bce75633,p/fobo.html
+umia,Umia,,GitHub umiafinance/protocol,unconfirmed,1,143,143,29,19,19,0,9,10,0.3,0xdd8adc20d54b7df79c92a1c28bc587dc37c41124e1b7f1960b351da29532c0c9,p/umia.html
+ant-chain,Ant Chain,Hooks and AMMs,GitHub AntChainL3/ant-chain,unconfirmed,1,59,59,15,10,9,1,9,9,0.3,0xff0e8066d29da026127c2c28e7ad86accb3643483cc14accbc9e0116ba5b4fce,p/ant-chain.html
+kaskad-mcp,Kaskad,Agents,GitHub Kaskad-Lending/kaskad-mcp,unconfirmed,1,200,200,31,10,9,1,9,9,0.3,0x927ecbaef148bf57a43cad29da038e2fb9ca680637b92f2dc6540c17248f5907,p/kaskad-mcp.html
+troya-agent,Troya,Agents,GitHub troyaagent/troya-agent,unconfirmed,1,101,101,13,11,9,2,8,8,0.3,0xbf78c6b329bc2d6d68c78bbab68b12298a9c41a83aaa06e0ed25271e47432369,p/troya-agent.html
+hive,Hive,Vaults,GitHub ProjectHive-IMD/Hive,unconfirmed,1,82,82,17,10,8,2,8,8,0.3,0xa1c8d2368e5319d3a31d98facc550cebfe152b6167316857ee03b105754fe400,p/hive.html
+mortise,Mortise,Agents,GitHub mortiseagentvault/mortise,unconfirmed,1,248,248,59,16,6,10,6,6,0.3,0xd02f579679ff2e96c1a05fc99259bfcbc55a75c8c0bb25dd1a3c2bc986b426b1,p/mortise.html
+new-jazz-city,New Jazz City,Agents,GitHub nebulamji/new-jazz-city,unconfirmed,1,349,349,34,9,6,3,6,6,0.3,0x569c5441a91f2d9ad6e27003f8d50a1b5b18432a68e39e954b94a2491e8b58f2,p/new-jazz-city.html
+polydash,Polydash,Agents,GitHub polydash-labs/Polydash,unconfirmed,1,174,174,10,8,6,2,6,6,0.3,0x42c539f58072cfa70e54cce864da85c8afe0d0408b2efa5e2e703c2a1218970e,p/polydash.html
+nftxv4hook-aa49ad,NFTXV4Hook,Hooks and AMMs,Uniswap hook list,unconfirmed,1,116,116,32,6,6,0,6,6,0.3,0x4a855adde6c5d86fc659f18d8b7a3a865a9ea01d037a543b5dce77ff3013d859,p/nftxv4hook-aa49ad.html
+gloam,Gloam,Agents,GitHub gloamtrade/gloam,unconfirmed,1,290,290,42,8,6,2,5,5,0.3,0xfa22051ed78ae78349d6e0bd82b5a6dd8805c183e288319befb9591e3e7b7d8b,p/gloam.html
+heph,Heph,Hooks and AMMs,GitHub heph-fleet/heph,unconfirmed,1,435,435,14,8,2,6,2,2,0.3,0x6a22b6b8ee8acea006cae7ef9c202cf2801f1936f268df53c0d244c5ddc3d022,p/heph.html
+peridot,Peridot,,GitHub PeridotFinance/PeridotV2-Robinhood,unconfirmed,1,13,13,3,0,0,0,0,0,0.3,0x8c1ddd87b20120a73bb56a68e35441905458a6e1ec705b6f5d51cf820f9cbaab,p/peridot.html
+saffron-ui-scaffold,saffron-ui-scaffold vaults,Vaults,GitHub saffron-finance/saffron-ui-scaffold,unconfirmed,1,18,18,7,0,0,0,0,0,0.3,0x3e88eb7f32a42d5a4c0196748cdf9ff8be00be5df5cd162892764d0c6ca6be0e,p/saffron-ui-scaffold.html
