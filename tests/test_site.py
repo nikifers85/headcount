@@ -649,10 +649,16 @@ def test_typefaces_are_local_and_licensed(site):
 
 
 def test_brand_is_readable_and_pages_have_one_h1(site):
+    """the wordmark draws its «o» as a dot; as plain text and for a screen reader it is the name, once."""
     d, _, _, _ = site
+    name = build.CFG["product_name"]
     for f in [x for x in files(d) if x.endswith(".html")]:
         t = read(d, f)
-        assert '<span class="sr">%s</span>' % build.CFG["product_name"] in t, f
+        marks = re.findall(r'<(a|div) class="brand"([^>]*)>(.*?)</\1>', t)
+        assert len(marks) == 1, f
+        tag, attrs, inner = marks[0]
+        assert re.sub(r"<[^>]+>", "", inner) == name, f
+        assert tag == "div" or 'aria-label="%s"' % name in attrs, f
         assert len(re.findall(r"<h1[ >]", t)) == 1, f
 
 

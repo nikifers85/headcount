@@ -62,6 +62,17 @@ python capturas.py og.png        # only the share image (then rebuild, or copy i
 `data/<slug>.proof.json`). The engine folder is never written. The output is deterministic: the date in the footer
 is the date of the engine commit, not the build time. `dist/` and `capturas/` are not tracked.
 
+## Publishing
+
+The site is the `gh-pages` branch, served by GitHub Pages. Commit and push `main` first, so the source of what is
+published is public too.
+
+```
+python build.py
+python -m pytest -q tests
+python -m ghp_import -n -p -m "Headcount: site of <date>" dist    # commits dist/ to gh-pages and pushes it
+```
+
 ## Design
 
 One dot is one wallet. Every figure of the site is drawn as dots of four tones, always with the same meaning:
@@ -89,6 +100,8 @@ One dot is one wallet. Every figure of the site is drawn as dots of four tones, 
 - `capturas.py` shoots with reduced motion forced, so the dots are in their final colours. `HEADCOUNT_BROWSER` and
   `HEADCOUNT_BROWSER_ARGS` point it at another Chromium browser.
 - Badges carry a 1 px light rim, so they also read on dark pages.
+- The wordmark draws its first «o» as a dot. The letter stays in the markup, visually hidden, so the name reads
+  whole as plain text; the link carries the name as its label.
 
 ## When the sheets change
 

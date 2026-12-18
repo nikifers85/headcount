@@ -345,12 +345,12 @@ def evidence(F):
 # ---------------------------------------------------------------- HTML
 # brand: the first «o» of the name is drawn as a dot of the census (a real user)
 def brand_html():
+    """the wordmark: its first «o» is drawn as a dot and stays in the text, so the name reads whole as plain text."""
     name = CFG["product_name"]
     i = name.find("o")
     if i < 0:
         return '<i class="o" aria-hidden="true"></i> %s' % E(name)
-    return '<span aria-hidden="true">%s<i class="o"></i>%s</span><span class="sr">%s</span>' % (
-        E(name[:i]), E(name[i + 1:]), E(name))
+    return '%s<i class="o"><span class="sr">o</span></i>%s' % (E(name[:i]), E(name[i + 1:]))
 
 
 FAVICON = ("data:image/svg+xml," + quote('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">'
@@ -557,7 +557,7 @@ def page(title, body, depth=0, desc="", path="index.html", noindex=False, script
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
-<a class="brand" href="%sindex.html">%s</a>
+<a class="brand" href="%sindex.html" aria-label="%s">%s</a>
 <nav aria-label="Main"><a href="%sindex.html#ranking">Ranking</a><a href="%smethod.html">Method</a><a href="%sdeclare.html">Declare</a><a href="%sindex.html#data">Data</a></nav>
 </div></header>
 <main id="main" class="wrap %s">
@@ -567,7 +567,8 @@ def page(title, body, depth=0, desc="", path="index.html", noindex=False, script
 %s
 </body>
 </html>
-""" % (E(title), E(desc), "\n".join(meta), E(FAVICON), up, up, brand_html(), up, up, up, up, kind, body,
+""" % (E(title), E(desc), "\n".join(meta), E(FAVICON), up, up, E(CFG["product_name"]), brand_html(),
+       up, up, up, up, kind, body,
        FOOTER.replace("{up}", up),
        "\n".join('<script src="%sassets/%s" defer></script>' % (up, x) for x in scripts))
 
@@ -626,7 +627,7 @@ def ranking_table(rows):
             '<td class="c-kept num" data-label="Kept" data-v="%.6f"><span class="pct">%d%%</span></td>'
             '<td class="c-tx num" data-label="Transactions" data-v="%d">%s</td>'
             '<td class="c-proof" data-label="Proof" data-v="%s"><a href="p/%s.html#proof"><code>%s</code></a></td>'
-            '<td class="c-m" aria-hidden="true">%s%s%s wallets, %s%s active on 2+ days, %d%% kept</td></tr>' % (
+            '<td class="c-m">%s%s%s wallets, %s%s active on 2+ days, %d%% kept</td></tr>' % (
                 E(name_of(F).lower()), i, i, i, E(name_of(F).lower()), pub(F["slug"]), E(name_of(F)),
                 ' <span class="chip small">sample</span>' if sample(F) else "", E(subline(F)),
                 F["actores"], ge(F), n(F["actores"]), F["actores_2dias"], ge(F), n(F["actores_2dias"]),
