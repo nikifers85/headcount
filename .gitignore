@@ -1,0 +1,5 @@
+dist/
+capturas/
+private.json
+__pycache__/
+.pytest_cache/

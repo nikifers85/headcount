@@ -1,0 +1,12 @@
+{
+  "product_name": "Headcount",
+  "contact": "https://x.com/rmendezz__",
+  "whats_next": true,
+  "motor_dir": "../motor",
+  "motor_commit": "aaf0029",
+  "explorer_address_url": "https://robinhoodchain.blockscout.com/address/",
+  "explorer_url_source": "documented in ../motor/fichas/*.md (address links written by the motor)",
+  "site_url": "https://nikifers85.github.io/headcount",
+  "repo_url": "https://github.com/nikifers85/headcount",
+  "maintainer": ""
+}
